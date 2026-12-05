@@ -77,7 +77,7 @@ DHR,Danaher Corporation Common Stock,資本財・産業,Industrial Machinery/Com
 SCHW,Charles Schwab Corporation (The) Common Stock,金融,Investment Bankers/Brokers/Service,XLF,SCHW,76,156220957380.0
 T,AT&T Inc.,コミュニケーション・サービス,Telecommunications Equipment,XLC,T,77,154096829780.0
 TJX,TJX Companies Inc. (The) Common Stock,一般消費財,Clothing/Shoe/Accessory Stores,XLY,TJX,78,150543154770.0
-CRM,Salesforce Inc. Common Stock,情報技術,Computer Software: Prepackaged Software,XLK,CRM,79,150452630000.0
+CRM,Salesforce Inc. Common Stock,情報技術,Computer Software: Prepackaged Software,XLK,CRM,79,145516760000.0
 ISRG,Intuitive Surgical Inc. Common Stock,ヘルスケア,Industrial Specialties,XLV,ISRG,80,145250650716.0
 LMT,Lockheed Martin Corporation Common Stock,資本財・産業,Military/Government/Technical,XLI,LMT,81,142825548819.0
 MRVL,Marvell Technology Inc. Common Stock,情報技術,Semiconductors,SOXX,MRVL,82,141784136987.0
@@ -101,8 +101,8 @@ PLD,Prologis Inc. Common Stock,不動産,Real Estate Investment Trusts,XLRE,PLD,
 PH,Parker-Hannifin Corporation Common Stock,資本財・産業,Metal Fabrications,XLI,PH,100,121137660246.0
 FTNT,Fortinet Inc. Common Stock,情報技術,Computer peripheral equipment,XLK,FTNT,101,120830364005.0
 SYK,Stryker Corporation Common Stock,ヘルスケア,Medical/Dental Instruments,XLV,SYK,102,119361857394.0
-MDT,Medtronic plc. Ordinary Shares,ヘルスケア,Biotechnology: Electromedical & Electrotherapeutic Apparatus,XLV,MDT,103,118895866876.0
-NEM,Newmont Corporation,素材,Precious Metals,XLB,NEM,104,115208489746.0
+NEM,Newmont Corporation,素材,Precious Metals,XLB,NEM,103,115208489746.0
+MDT,Medtronic plc. Ordinary Shares,ヘルスケア,Biotechnology: Electromedical & Electrotherapeutic Apparatus,XLV,MDT,104,113993447783.0
 CME,CME Group Inc. Class A Common Stock,金融,Investment Bankers/Brokers/Service,XLF,CME,105,113503617058.0
 SO,Southern Company (The) Common Stock,公益,Electric Utilities: Central,XLU,SO,106,111908770107.0
 BKNG,Booking Holdings Inc. Common Stock,一般消費財,Transportation Services,XLY,BKNG,107,110008289935.0
@@ -230,7 +230,7 @@ WAB,Westinghouse Air Brake Technologies Corporation Common Stock,資本財・産
 MDLN,Medline Inc. Class A Common Stock,ヘルスケア,Medical/Dental Instruments,XLV,MDLN,229,50468883423.0
 LHX,L3Harris Technologies Inc. Common Stock,資本財・産業,Industrial Machinery/Components,XLI,LHX,230,50241612782.0
 KDP,Keurig Dr Pepper Inc. Common Stock,生活必需品,Beverages (Production/Distribution),XLP,KDP,231,49945111370.0
-ZS,Zscaler Inc. Common Stock,情報技術,EDP Services,XLK,ZS,232,49732237717.0
+ZS,Zscaler Inc. Common Stock,情報技術,EDP Services,XLK,ZS,232,49732640417.0
 DVN,Devon Energy Corporation Common Stock,エネルギー,Oil & Gas Production,XLE,DVN,233,49486395340.0
 ADSK,Autodesk Inc. Common Stock,情報技術,Computer Software: Prepackaged Software,XLK,ADSK,234,49335520000.0
 BKR,Baker Hughes Company Class A Common Stock,一般消費財,Oil and Gas Field Machinery,XLY,BKR,235,49058076566.0
@@ -272,8 +272,8 @@ AIG,American International Group Inc. New Common Stock,金融,Property-Casualty 
 PAYX,Paychex Inc. Common Stock,資本財・産業,Diversified Commercial Services,XLI,PAYX,271,41044548537.0
 PRU,Prudential Financial Inc. Common Stock,金融,Life Insurance,XLF,PRU,272,40950770000.0
 RBLX,Roblox Corporation Class A Common Stock,情報技術,Computer Software: Prepackaged Software,XLK,RBLX,273,40895860705.0
-WDAY,Workday Inc. Class A Common Stock,情報技術,EDP Services,XLK,WDAY,274,40586140000.0
-OKTA,Okta Inc. Class A Common Stock,情報技術,Computer Software: Prepackaged Software,XLK,OKTA,275,40574189180.0
+OKTA,Okta Inc. Class A Common Stock,情報技術,Computer Software: Prepackaged Software,XLK,OKTA,274,40607565114.0
+WDAY,Workday Inc. Class A Common Stock,情報技術,EDP Services,XLK,WDAY,275,40586140000.0
 SYY,Sysco Corporation Common Stock,一般消費財,Food Distributors,XLY,SYY,276,40440042605.0
 RVMD,Revolution Medicines Inc. Common Stock,ヘルスケア,Biotechnology: Biological Products (No Diagnostic Substances),XLV,RVMD,277,40328785085.0
 KR,Kroger Company (The) Common Stock,生活必需品,Food Chains,XLP,KR,278,40018290312.0
