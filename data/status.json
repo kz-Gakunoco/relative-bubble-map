@@ -1,20 +1,18 @@
 {
-  "ok": false,
-  "published": false,
+  "ok": true,
+  "published": true,
   "provider": "yfinance",
   "es_provider": "yfinance:ES=F",
   "spx_provider": "yfinance:^GSPC",
-  "generated_at_utc": "2026-12-11T11:40:21.907791+00:00",
-  "candidate_market_date": "2026-12-09",
-  "published_market_date": "2026-12-09",
+  "generated_at_utc": "2026-12-12T11:55:29.613844+00:00",
+  "candidate_market_date": "2026-12-11",
+  "published_market_date": "2026-12-11",
   "request_budget_used": 0,
   "record_count": 54,
-  "health_errors": [
-    "price_update_failed=RuntimeError: Yahoo returned no valid prices for: BAC,LIN"
-  ],
+  "health_errors": [],
   "health_warnings": [],
-  "history_rows_written": 0,
-  "history_total_rows": 0,
+  "history_rows_written": 54,
+  "history_total_rows": 2106,
   "missing_universe_tickers": [],
   "insufficient_history_tickers": {}
 }
