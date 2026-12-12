@@ -2,7 +2,7 @@ ticker,company,sector,theme,benchmark,provider_ticker,market_cap_rank,selection_
 AAPL,Apple Inc. Common Stock,情報技術,Computer Manufacturing,XLK,AAPL,1,4961141612980.0
 GOOGL,Alphabet Inc. Class A Common Stock,コミュニケーション・サービス,Computer Software: Programming Data Processing,XLC,GOOGL,2,3342738600000.0
 MSFT,Microsoft Corporation Common Stock,情報技術,Computer Software: Prepackaged Software,XLK,MSFT,3,3277031131907.0
-NVDA,NVIDIA Corporation Common Stock,情報技術,Semiconductors,SOXX,NVDA,4,3024791000000.0
+NVDA,NVIDIA Corporation Common Stock,情報技術,Semiconductors,SOXX,NVDA,4,3012240000000.0
 AMZN,Amazon.com Inc. Common Stock,一般消費財,Catalog/Specialty Distribution,XLY,AMZN,5,2702203262669.0
 SPCX,Space Exploration Technologies Corp. Class A Common Stock,情報技術,Computer Software: Programming Data Processing,XLK,SPCX,6,1890076636382.0
 META,Meta Platforms Inc. Class A Common Stock,コミュニケーション・サービス,Computer Software: Programming Data Processing,XLC,META,7,1659946382461.0
@@ -20,7 +20,7 @@ XOM,ExxonMobil Holdings Corporation Common Stock,エネルギー,Integrated oil 
 JNJ,Johnson & Johnson Common Stock,ヘルスケア,Biotechnology: Pharmaceutical Preparations,XLV,JNJ,19,619027798351.0
 MA,Mastercard Incorporated Common Stock,一般消費財,Business Services,XLY,MA,20,577981792833.0
 ABBV,AbbVie Inc. Common Stock,ヘルスケア,Biotechnology: Pharmaceutical Preparations,XLV,ABBV,21,517805520680.0
-COST,Costco Wholesale Corporation Common Stock,生活必需品,Department/Specialty Retail Stores,XLP,COST,22,472907641253.0
+COST,Costco Wholesale Corporation Common Stock,生活必需品,Department/Specialty Retail Stores,XLP,COST,22,473636171736.0
 CSCO,Cisco Systems Inc. Common Stock (DE),情報技術,Computer Communications Equipment,XLK,CSCO,23,457678809681.0
 PLTR,Palantir Technologies Inc. Class A Common Stock,情報技術,Computer Software: Prepackaged Software,XLK,PLTR,24,435444383501.0
 CVX,Chevron Corporation Common Stock,エネルギー,Integrated oil Companies,XLE,CVX,25,412836825144.0
@@ -286,7 +286,7 @@ PRU,Prudential Financial Inc. Common Stock,金融,Life Insurance,XLF,PRU,284,374
 INSM,Insmed Incorporated Common Stock,ヘルスケア,Biotechnology: Pharmaceutical Preparations,XLV,INSM,285,37391179866.0
 PEG,Public Service Enterprise Group Incorporated Common Stock,公益,Power Generation,XLU,PEG,286,36740586233.0
 CCI,Crown Castle Inc. Common Stock,不動産,Real Estate Investment Trusts,XLRE,CCI,287,36667968868.0
-P,Everpure Inc. Class A common stock,情報技術,Electronic Components,XLK,P,288,36361757629.0
+P,Everpure Inc. Class A common stock,情報技術,Electronic Components,XLK,P,288,36513207787.0
 VMC,Vulcan Materials Company (Holding Company) Common Stock,資本財・産業,Mining & Quarrying of Nonmetallic Minerals (No Fuels),XLI,VMC,289,36076975302.0
 HSY,The Hershey Company Common Stock,生活必需品,Specialty Foods,XLP,HSY,290,35904141593.0
 RKLB,Rocket Lab Corporation Common Stock,資本財・産業,Military/Government/Technical,XLI,RKLB,291,35772383789.0
