@@ -4,7 +4,7 @@
   "provider": "yfinance",
   "es_provider": "yfinance:ES=F",
   "spx_provider": "yfinance:^GSPC",
-  "generated_at_utc": "2026-12-13T09:50:16.210530+00:00",
+  "generated_at_utc": "2026-12-14T10:18:13.629943+00:00",
   "candidate_market_date": "2026-12-11",
   "published_market_date": "2026-12-11",
   "request_budget_used": 0,
