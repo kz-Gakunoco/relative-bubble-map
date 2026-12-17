@@ -4,9 +4,9 @@
   "provider": "yfinance",
   "es_provider": "yfinance:ES=F",
   "spx_provider": "yfinance:^GSPC",
-  "generated_at_utc": "2026-12-16T10:00:10.616504+00:00",
-  "candidate_market_date": "2026-12-15",
-  "published_market_date": "2026-12-15",
+  "generated_at_utc": "2026-12-17T02:54:51.448605+00:00",
+  "candidate_market_date": "2026-12-16",
+  "published_market_date": "2026-12-16",
   "request_budget_used": 0,
   "record_count": 300,
   "health_errors": [],
@@ -17,14 +17,14 @@
     "recent_listing_ret_20D_unavailable=ANT"
   ],
   "history_rows_written": 300,
-  "history_total_rows": 11400,
+  "history_total_rows": 11700,
   "missing_universe_tickers": [],
   "insufficient_history_tickers": {
-    "ANT": 18,
-    "HONA": 128,
-    "MDLN": 250,
-    "SNDK": 462,
-    "SPCX": 129,
-    "VYLR": 53
+    "ANT": 19,
+    "HONA": 129,
+    "MDLN": 251,
+    "SNDK": 463,
+    "SPCX": 130,
+    "VYLR": 54
   }
 }
