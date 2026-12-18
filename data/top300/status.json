@@ -1,30 +1,8 @@
 {
-  "ok": true,
-  "published": true,
-  "provider": "yfinance",
-  "es_provider": "yfinance:ES=F",
-  "spx_provider": "yfinance:^GSPC",
-  "generated_at_utc": "2026-12-17T02:54:51.448605+00:00",
-  "candidate_market_date": "2026-12-16",
-  "published_market_date": "2026-12-16",
-  "request_budget_used": 0,
-  "record_count": 300,
-  "health_errors": [],
-  "health_warnings": [
-    "industry_z_20D_missing=ANT,HONA,SPCX,VYLR",
-    "spx_z_20D_missing=ANT,HONA,SPCX,VYLR",
-    "es_z_20D_missing=ANT,HONA,SPCX,VYLR",
-    "recent_listing_ret_20D_unavailable=ANT"
-  ],
-  "history_rows_written": 300,
-  "history_total_rows": 11700,
-  "missing_universe_tickers": [],
-  "insufficient_history_tickers": {
-    "ANT": 19,
-    "HONA": 129,
-    "MDLN": 251,
-    "SNDK": 463,
-    "SPCX": 130,
-    "VYLR": 54
-  }
+  "ok": false,
+  "published": false,
+  "generated_at_utc": "2026-12-18T01:50:24.641022+00:00",
+  "health_errors": [
+    "ReadTimeout: HTTPSConnectionPool(host='api.nasdaq.com', port=443): Read timed out. (read timeout=60)"
+  ]
 }
