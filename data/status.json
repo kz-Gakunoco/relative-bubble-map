@@ -1,18 +1,20 @@
 {
-  "ok": true,
-  "published": true,
+  "ok": false,
+  "published": false,
   "provider": "yfinance",
   "es_provider": "yfinance:ES=F",
   "spx_provider": "yfinance:^GSPC",
-  "generated_at_utc": "2026-12-20T01:16:42.036019+00:00",
+  "generated_at_utc": "2026-12-21T01:26:29.397556+00:00",
   "candidate_market_date": "2026-12-18",
   "published_market_date": "2026-12-18",
   "request_budget_used": 0,
   "record_count": 54,
-  "health_errors": [],
+  "health_errors": [
+    "price_update_failed=RuntimeError: Yahoo returned no valid prices for: JNJ"
+  ],
   "health_warnings": [],
-  "history_rows_written": 54,
-  "history_total_rows": 2322,
+  "history_rows_written": 0,
+  "history_total_rows": 0,
   "missing_universe_tickers": [],
   "insufficient_history_tickers": {}
 }
