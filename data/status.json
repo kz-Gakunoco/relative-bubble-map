@@ -4,17 +4,17 @@
   "provider": "yfinance",
   "es_provider": "yfinance:ES=F",
   "spx_provider": "yfinance:^GSPC",
-  "generated_at_utc": "2026-12-23T02:41:59.758996+00:00",
-  "candidate_market_date": "2026-12-22",
-  "published_market_date": "2026-12-22",
+  "generated_at_utc": "2026-12-24T02:51:10.516649+00:00",
+  "candidate_market_date": "2026-12-23",
+  "published_market_date": "2026-12-23",
   "request_budget_used": 0,
   "record_count": 54,
   "health_errors": [],
   "health_warnings": [
-    "stale_ticker_dates=AAPL:2026-12-21,ABBV:2026-12-21,ABT:2026-12-21,AMAT:2026-12-21,AMZN:2026-12-21,AVGO:2026-12-21,BAC:2026-12-21,BKNG:2026-12-21,BLK:2026-12-21,BRK.B:2026-12-21,CAT:2026-12-21,CEG:2026-12-21,COST:2026-12-21,CRM:2026-12-21,CSCO:2026-12-21,CVX:2026-12-21,EQIX:2026-12-21,ETN:2026-12-21,FCX:2026-12-21,GE:2026-12-21,GEV:2026-12-21,GOOGL:2026-12-21,GS:2026-12-21,HD:2026-12-21,INTC:2026-12-21,JNJ:2026-12-21,JPM:2026-12-21,KO:2026-12-21,LIN:2026-12-21,LLY:2026-12-21,MCD:2026-12-21,META:2026-12-21,MSFT:2026-12-21,NEE:2026-12-21,NFLX:2026-12-21,NVDA:2026-12-21,PEP:2026-12-21,PG:2026-12-21,PLD:2026-12-21,RTX:2026-12-21,SHW:2026-12-21,SLB:2026-12-21,SO:2026-12-21,TJX:2026-12-21,TMO:2026-12-21,TMUS:2026-12-21,TSLA:2026-12-21,TXN:2026-12-21,UNH:2026-12-21,UNP:2026-12-21,V:2026-12-21,WELL:2026-12-21,WMT:2026-12-21,XOM:2026-12-21"
+    "stale_ticker_dates=ABBV:2026-12-22,CEG:2026-12-22,GEV:2026-12-22,META:2026-12-22"
   ],
   "history_rows_written": 54,
-  "history_total_rows": 2430,
+  "history_total_rows": 2484,
   "missing_universe_tickers": [],
   "insufficient_history_tickers": {}
 }
