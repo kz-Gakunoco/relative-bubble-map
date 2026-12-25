@@ -1,7 +1,7 @@
 {
   "ok": false,
   "published": false,
-  "generated_at_utc": "2026-12-24T02:57:55.550269+00:00",
+  "generated_at_utc": "2026-12-25T02:48:56.954571+00:00",
   "health_errors": [
     "ReadTimeout: HTTPSConnectionPool(host='api.nasdaq.com', port=443): Read timed out. (read timeout=60)"
   ]
