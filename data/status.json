@@ -4,13 +4,17 @@
   "provider": "yfinance",
   "es_provider": "yfinance:ES=F",
   "spx_provider": "yfinance:^GSPC",
-  "generated_at_utc": "2026-12-25T02:42:05.751392+00:00",
+  "generated_at_utc": "2026-12-26T02:30:02.456302+00:00",
   "candidate_market_date": "2026-12-23",
   "published_market_date": "2026-12-23",
   "request_budget_used": 0,
   "record_count": 54,
   "health_errors": [
-    "price_update_failed=RuntimeError: Yahoo returned no valid prices for: AAPL"
+    "price_update_failed=RuntimeError: Yahoo returned no valid prices for: XLC",
+    "stale_price_date=META:2026-12-22 overdue_weekdays=3",
+    "stale_price_date=ABBV:2026-12-22 overdue_weekdays=3",
+    "stale_price_date=GEV:2026-12-22 overdue_weekdays=3",
+    "stale_price_date=CEG:2026-12-22 overdue_weekdays=3"
   ],
   "health_warnings": [
     "stale_ticker_dates=ABBV:2026-12-22,CEG:2026-12-22,GEV:2026-12-22,META:2026-12-22"
